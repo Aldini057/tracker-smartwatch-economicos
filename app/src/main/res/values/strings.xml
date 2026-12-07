@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tracker Smartwatch</string>
+    <string name="channel_name">Pruebas de Respuesta Smartwatch</string>
+    <string name="channel_description">Notificaciones con respuesta rápida para probar smartwatches económicos con InfoWear</string>
+</resources>
